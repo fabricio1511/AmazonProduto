@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:background="@color/white"
+
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hello World!"
+        android:background="@color/white"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <View
+        android:id="@+id/blue_bar"
+        android:layout_width="416dp"
+        android:layout_height="110dp"
+        android:layout_marginTop="4dp"
+        android:background="#232F3E"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/btn_image"
+        android:layout_width="42dp"
+        android:layout_height="51dp"
+        android:layout_marginStart="28dp"
+        android:layout_marginTop="32dp"
+        android:src="@android:drawable/ic_menu"
+        android:tint="#FFFFFF"
+        app:layout_constraintStart_toStartOf="@id/blue_bar"
+        app:layout_constraintTop_toTopOf="@id/blue_bar" />
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="410dp"
+        android:layout_height="329dp"
+        app:srcCompat="@drawable/pc_montado"
+        tools:layout_editor_absoluteX="2dp"
+        tools:layout_editor_absoluteY="120dp" />
+
+    <ImageView
+        android:id="@+id/imageView4"
+        android:layout_width="175dp"
+        android:layout_height="147dp"
+        app:srcCompat="@drawable/amazon_png25"
+        tools:layout_editor_absoluteX="128dp"
+        tools:layout_editor_absoluteY="-8dp" />
+
+    <TextView
+        android:id="@+id/textView3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Computadores e Informática›Computadores Desktop›CPUs"
+        tools:layout_editor_absoluteX="16dp"
+        tools:layout_editor_absoluteY="120dp" />
+
+    <LinearLayout
+        android:id="@+id/card480"
+        android:layout_width="0dp"
+        android:layout_height="120dp"
+        android:orientation="vertical"
+        android:padding="10dp"
+        android:background="@drawable/card_bg"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/card120"
+        android:layout_marginEnd="8dp">
+
+        <TextView
+            android:text="480 GB"
+            android:textSize="16sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:text="R$2.469,00"
+            android:textSize="14sp"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/card120"
+        android:layout_width="0dp"
+        android:layout_height="120dp"
+        android:orientation="vertical"
+        android:padding="10dp"
+        android:background="@drawable/card_bg"
+        app:layout_constraintTop_toTopOf="@id/card480"
+        app:layout_constraintStart_toEndOf="@id/card480"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginStart="8dp">
+
+        <TextView
+            android:text="120 GB"
+            android:textSize="16sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:text="R$2.139,00"
+            android:textSize="14sp"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/card240"
+        android:layout_width="0dp"
+        android:layout_height="120dp"
+        android:orientation="vertical"
+        android:padding="10dp"
+        android:background="@drawable/card_bg"
+        app:layout_constraintTop_toBottomOf="@id/card480"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/card1000"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="8dp">
+
+        <TextView
+            android:text="240 GB"
+            android:textSize="16sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:text="R$2.259,00"
+            android:textSize="14sp"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/card1000"
+        android:layout_width="0dp"
+        android:layout_height="120dp"
+        android:orientation="vertical"
+        android:padding="10dp"
+        android:background="@drawable/card_selected"
+        app:layout_constraintTop_toTopOf="@id/card240"
+        app:layout_constraintStart_toEndOf="@id/card240"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginStart="8dp">
+
+        <TextView
+            android:text="1000 GB"
+            android:textSize="16sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:text="R$2.899,00"
+            android:textSize="14sp"/>
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/imageView8"
+        android:layout_width="389dp"
+        android:layout_height="558dp"
+        app:srcCompat="@drawable/imagem_29_04_2026__s_10_14"
+        tools:layout_editor_absoluteX="44dp"
+        tools:layout_editor_absoluteY="335dp" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
